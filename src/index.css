@@ -1,0 +1,102 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Definition of the design system. All colors, gradients, fonts, etc should be defined here. 
+All colors MUST be HSL.
+*/
+
+ @layer base {
+  :root {
+    /* Bold Energy color palette - powerful fitness aesthetic */
+    --background: 0 0% 98%;
+    --foreground: 208 51% 11%;
+
+    --card: 0 0% 100%;
+    --card-foreground: 208 51% 11%;
+
+    --popover: 0 0% 100%;
+    --popover-foreground: 208 51% 11%;
+
+    /* Electric Orange/Pink gradient primary */
+    --primary: 17 100% 60%;
+    --primary-foreground: 0 0% 100%;
+    --primary-glow: 329 92% 56%;
+
+    /* Deep Navy secondary */
+    --secondary: 208 51% 11%;
+    --secondary-foreground: 0 0% 100%;
+
+    /* Muted tones */
+    --muted: 210 20% 95%;
+    --muted-foreground: 208 20% 40%;
+
+    /* Bright Cyan accent */
+    --accent: 183 100% 50%;
+    --accent-foreground: 208 51% 11%;
+
+    --destructive: 0 84% 60%;
+    --destructive-foreground: 0 0% 100%;
+
+    --border: 210 20% 90%;
+    --input: 210 20% 90%;
+    --ring: 17 100% 60%;
+
+    --radius: 0.75rem;
+
+    /* Bold Energy Gradients */
+    --gradient-primary: linear-gradient(135deg, hsl(17 100% 60%), hsl(329 92% 56%));
+    --gradient-secondary: linear-gradient(135deg, hsl(208 51% 11%), hsl(0 0% 11%));
+    --gradient-hero: linear-gradient(135deg, hsl(17 100% 60% / 0.1), hsl(329 92% 56% / 0.1), hsl(183 100% 50% / 0.05));
+    --gradient-accent: linear-gradient(135deg, hsl(183 100% 50%), hsl(329 92% 56%));
+
+    /* Powerful Shadows */
+    --shadow-soft: 0 4px 24px -4px hsl(17 100% 60% / 0.2);
+    --shadow-card: 0 12px 40px -8px hsl(17 100% 60% / 0.25);
+    --shadow-glow: 0 0 40px hsl(329 92% 56% / 0.3);
+
+    /* Transitions */
+    --transition-smooth: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+  }
+
+  .dark {
+    --background: 208 51% 8%;
+    --foreground: 0 0% 98%;
+
+    --card: 208 51% 11%;
+    --card-foreground: 0 0% 98%;
+
+    --popover: 208 51% 11%;
+    --popover-foreground: 0 0% 98%;
+
+    --primary: 17 100% 60%;
+    --primary-foreground: 0 0% 100%;
+    --primary-glow: 329 92% 56%;
+
+    --secondary: 208 51% 18%;
+    --secondary-foreground: 0 0% 98%;
+
+    --muted: 208 40% 15%;
+    --muted-foreground: 210 20% 70%;
+
+    --accent: 183 100% 50%;
+    --accent-foreground: 208 51% 11%;
+
+    --destructive: 0 84% 60%;
+    --destructive-foreground: 0 0% 100%;
+
+    --border: 208 40% 20%;
+    --input: 208 40% 20%;
+    --ring: 17 100% 60%;
+  }
+}
+
+ @layer base {
+  * {
+    @apply border-border;
+  }
+
+  body {
+    @apply bg-background text-foreground;
+  }
+}
